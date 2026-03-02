@@ -10,7 +10,7 @@ mdc: true
 layout: cover
 ---
 
-# Vienna.rb #66
+# Vienna.rb #67
 
 ## The Ruby Spring Meetup 🌸
 
