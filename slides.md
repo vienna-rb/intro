@@ -1,5 +1,5 @@
 ---
-title: Vienna.rb #66
+title: Vienna.rb #67
 info: |
   Welcome to Vienna.rb!
 
@@ -8,12 +8,11 @@ transition: slide-left
 favicon: /img/icon-512.webp
 mdc: true
 layout: cover
-background: /intro.avif
 ---
 
 # Vienna.rb #66
 
-## The Ruby Christmas Meetup 🎄
+## The Ruby Spring Meetup 🌸
 
 ---
 layout: image
@@ -21,19 +20,8 @@ image: /talks.webp
 ---
 
 ---
-layout: image-left
-image: https://images.unsplash.com/photo-1616372383709-de2bc15e3dee?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
----
-
-# Cookie Exchange
-
-1. Cookies go in the Kitchen
-2. Write down name & ingredients
-3. Enjoy! 🍪
-
----
 layout: image
-image: /rorvswild.webp
+image: /tinyconf.png
 ---
 
 ---
@@ -42,9 +30,32 @@ image: /rubyconf-austria.webp
 ---
 
 ---
+layout: image
+image: /lineup.png
+---
+
+---
+layout: image-right
+image: /scholarship-qr.png
+---
+
+# Scholarship Program
+
+Limited number of tickets available for members of historically marginalized or under-represented communities 🌈
+
+---
+layout: image-right
+image: /tickets-qr.png
+---
+
+# 10% off with Code `Vienna_rb`
+
+Get your tickets at https://ti.to/rubyconfat/2026
+
+---
 layout: center
 class: bg-white
 backgroundSize: contain
 ---
 
-![Sentry](/img/sentry.webp)
+![Meister](/img/meister.webp)
