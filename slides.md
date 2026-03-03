@@ -21,6 +21,11 @@ image: /talks.webp
 
 ---
 layout: image
+image: /passport.webp
+---
+
+---
+layout: image
 image: /tinyconf.png
 ---
 
