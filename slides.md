@@ -1,5 +1,5 @@
 ---
-title: Vienna.rb #67
+title: "Vienna.rb #68"
 info: |
   Welcome to Vienna.rb!
 
@@ -10,52 +10,33 @@ mdc: true
 layout: cover
 ---
 
-# Vienna.rb #67
+# Vienna.rb #68
 
-## The Ruby Spring Meetup 🌸
-
----
-layout: image
-image: /talks.webp
----
+## Ruby Autumn Meetup 🍂
 
 ---
 layout: image
-image: /passport.webp
+image: /event-68.png
 ---
+
+---
+layout: center
+class: newcomers
+---
+
+# Is this your first time at Vienna.rb?
+
+## Raise your hand.
+
+Everyone else find someone with their hand up, say hello, and make them feel welcome.
 
 ---
 layout: image
-image: /tinyconf.png
+image: /packt-polished-ruby-raffle.png
+class: giveaway-slide
 ---
 
----
-layout: image
-image: /rubyconf-austria.webp
----
-
----
-layout: image
-image: /lineup.png
----
-
----
-layout: image-right
-image: /scholarship-qr.png
----
-
-# Scholarship Program
-
-Limited number of tickets available for members of historically marginalized or under-represented communities 🌈
-
----
-layout: image-right
-image: /tickets-qr.png
----
-
-# 10% off with Code `Vienna_rb`
-
-Get your tickets at https://ti.to/rubyconfat/2026
+# Giveaway!
 
 ---
 layout: center
@@ -63,4 +44,4 @@ class: bg-white
 backgroundSize: contain
 ---
 
-![Meister](/img/meister.webp)
+![Platogo](/platogo-logo-blue.png)
