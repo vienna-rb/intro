@@ -1,5 +1,4 @@
 :root {
-  --vienna-red: #ff0000;
   --vienna-ink: #000000;
   --vienna-paper: #ffffff;
   --vienna-display: "Josefin Sans", system-ui, sans-serif;
@@ -20,11 +19,13 @@
 }
 
 .slidev-layout.cover h1 {
-  color: var(--vienna-red);
   font-size: 4rem;
 }
 
 .slidev-layout.cover h2 {
-  color: var(--vienna-ink);
   font-size: 2rem;
+}
+
+.slidev-layout.sentry-slide {
+  background-color: #181225;
 }
