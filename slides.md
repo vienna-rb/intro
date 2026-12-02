@@ -26,6 +26,13 @@ backgroundSize: contain
 ---
 
 ---
+layout: image
+image: /rcc-berlin-discount.png
+backgroundSize: contain
+title: Ruby Community Conference Berlin — 5% off with RUBYCOMMUNITY5
+---
+
+---
 layout: center
 class: text-center
 ---
