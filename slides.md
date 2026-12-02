@@ -27,13 +27,6 @@ backgroundSize: contain
 
 ---
 layout: center
-class: sentry-slide
----
-
-![Sentry](/sentry-white.svg){width=400}
-
----
-layout: center
 class: text-center
 ---
 
@@ -42,3 +35,10 @@ class: text-center
 # Thank you, Roy Tomeij
 
 [roys.blog](https://roys.blog/)
+
+---
+layout: center
+class: sentry-slide
+---
+
+![Sentry](/sentry-white.svg){width=400}
